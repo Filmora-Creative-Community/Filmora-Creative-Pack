@@ -78,6 +78,6 @@ Always download Filmora only from the official vendor site.
 ---
 
 ## 📬 Contacts
-- 🌐 Website: [yourdomain.com](https://Filmora.com)  
-- ✉️ Email: [support@yourdomain.com](mailto:support@Filmora.com)  
-- 💬 Telegram: [@YourChannel](https://t.me/Filmora)
+- 🌐 Website: [Filmora.com](https://Filmora.com)  
+- ✉️ Email: [support@Filmora.com](mailto:support@Filmora.com)  
+- 💬 Telegram: [@Filmora](https://t.me/Filmora)
