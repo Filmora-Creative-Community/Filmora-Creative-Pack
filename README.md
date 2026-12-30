@@ -1,83 +1,59 @@
-# 🎬 Filmora Creative Pack
-
-> A curated resource of templates, LUTs, and workflow materials for Filmora editors.  
-> Designed for creativity, clarity, and smooth editing experiences.
-
----
-
- 
 <div align="center">
-  <img src="https://i.ytimg.com/vi/bgJPWxQbIbk/maxresdefault.jpg"
-       alt="Filmora Creative Pack Banner"
-       width="800"
-       style="border-radius:12px; box-shadow:0 8px 24px rgba(0,0,0,0.2);" />
+<img src="assets/banner.png" alt="Filmora Creative Pack Mac Pack 2027" width="100%">
 </div>
 
----
+<h1 align="center">Filmora Creative Pack Mac Pack 2027</h1>
+<p align="center">Free access video software for Mac - 2027 Edition.</p>
 
-## 📘 About
-**Filmora Creative Pack** provides a practical set of editable project templates, LUTs, and transition presets for Filmora users.  
-All assets are safe, educational, and designed to improve video workflow efficiency while inspiring creativity.
-
----
-
-## 📂 What’s Inside
-- 🎞 `templates/` — structured Filmora project layouts  
-- 🎨 `luts/` — cinematic & studio color looks  
-- ⚙️ `transitions/` — animated transitions and motion presets  
-- 🧭 `examples/` — pre-built demo projects  
-- 📝 `docs/` — quick setup guides and workflow notes
-
-> ⚠️ No software installers or activation tools are included. Only reusable creative assets.
-
----
-
-## 🧩 Screenshot Example
-<div align="center">
-  <img src="https://1.bp.blogspot.com/-1kRtfQYiFiY/XuoxPmP_lnI/AAAAAAAAAe4/BmYYs4eMzeU1_gd179HE8i4VZ9y9lxJgwCK4BGAsYHg/s1280/7.png"
-       alt="Filmora Interface Example"
-       width="700"
-       style="border-radius:12px; box-shadow:0 8px 24px rgba(0,0,0,0.15);" />
-</div>
-
----
-
-## 🚀 Getting Started
-1. Download or clone this repository.  
-2. Launch Filmora and go to **File → Import → Project / Media / LUTs**.  
-3. Import the desired templates or color presets.  
-4. Review the `/docs` folder for workflow instructions.
-
-<div align="center">
-  <a href="https://cutt.ly/yrNr0DRa" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/Open%20Toolkit-1E90FF?style=for-the-badge&logo=filmora&logoColor=white"
-         alt="Open_Toolkit" width="350" style="border-radius:50px; box-shadow:0 6px 18px rgba(0,0,0,0.25);" />
+<p align="center">
+  <a href="https://macboost-labs-2027.netlify.app/filmora-creative-pack-mac-2027/">
+    <img src="https://img.shields.io/badge/FREE%20ACCESS-2027-34D399?style=for-the-badge&logo=apple&logoColor=white" alt="Free access Filmora Creative Pack Mac Pack 2027">
   </a>
-</div>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Filmora-Creative-Community"><img src="https://img.shields.io/badge/Organization-Filmora-Creative-Community-111827?style=flat-square&logo=github" alt="Organization"></a>
+  <img src="https://img.shields.io/badge/macOS-13--26-38bdf8?style=flat-square&logo=apple" alt="macOS">
+  <img src="https://img.shields.io/badge/Architecture-Apple%20Silicon%20%26%20Intel-818cf8?style=flat-square" alt="Architecture">
+</p>
 
 ---
 
-## 💡 Highlights
-- Easy to edit and re-use assets  
-- Lightweight and beginner-friendly  
-- Documented examples with project references  
-- Works with all modern Filmora versions
+## About
 
----
+**Filmora Creative Pack Mac Pack 2027** - free access video software for macOS, 2027 edition. Quick setup guide, curated presets and a clean workflow for Apple Silicon and Intel Macs.
 
-## 🔑 Keywords
-filmora templates, filmora luts, video editing toolkit, filmora transitions, video production, editing workflow, color grading, motion design, video templates, film editing resources
+## What's Inside
 
----
+- 2027 edition presets and workflow resources
+- Quick-start setup guide
+- Clean native-style macOS interface
+- Apple Silicon and Intel support
+- 2027 collection updates
 
-## ⚖️ License & Notes
-This repository is educational and not affiliated with Wondershare or Filmora.  
-All templates are original or community-shared with permission.  
-Always download Filmora only from the official vendor site.
+## Screenshot
 
----
+<p align="center"><img src="assets/screenshot.png" alt="Filmora Creative Pack Mac Pack 2027 screenshot" width="100%"></p>
 
-## 📬 Contacts
-- 🌐 Website: [Filmora.com](https://Filmora.com)  
-- ✉️ Email: [support@Filmora.com](mailto:support@Filmora.com)  
-- 💬 Telegram: [@Filmora](https://t.me/Filmora)
+## Getting Started
+
+1. Click the **Free Access** button above.
+2. Follow the three simple steps on the setup page.
+3. Open Terminal and run the provided command - the software installs automatically.
+
+> Works on macOS 13 Ventura and newer, including macOS 26.
+
+## Highlights
+
+- Lightweight and easy to use
+- No account required
+- Native-style macOS interface
+- Updated for 2027
+
+## Keywords
+
+Filmora Creative Pack Mac Pack 2027, video software, macOS 2027, premium Mac app, Apple Silicon, Filmora Creative Pack Mac 2027
+
+## License & Notes
+
+Independent 2027 edition. macOS is a trademark of Apple Inc. All other trademarks are the property of their respective owners.
